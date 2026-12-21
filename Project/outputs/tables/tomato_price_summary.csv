@@ -1,0 +1,5 @@
+commodity,min_price_npr,max_price_npr,avg_price_npr,price_range_npr
+Tomato Big (Indian),60,70,65.0,10
+Tomato Small (Local),20,30,25.0,10
+Tomato Small (Tunnel),35,52,43.5,17
+Tomato Small (Terai),30,45,35.42,15

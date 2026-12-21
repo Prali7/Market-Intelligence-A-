@@ -1,0 +1,161 @@
+data_status,batch_id,crop,loss_stage,quantity_in_kg,quantity_out_kg,damaged_kg
+SYNTHETIC,B01,Cucumber (Local),farm,511.0,475.7,35.3
+SYNTHETIC,B01,Cucumber (Local),collection,475.7,462.2,13.5
+SYNTHETIC,B01,Cucumber (Local),wholesale,462.2,427.0,35.2
+SYNTHETIC,B01,Cucumber (Local),retail,427.0,418.6,8.4
+SYNTHETIC,B02,French Bean (Local),farm,480.0,478.3,1.7
+SYNTHETIC,B02,French Bean (Local),collection,478.3,461.1,17.2
+SYNTHETIC,B02,French Bean (Local),wholesale,461.1,439.2,21.9
+SYNTHETIC,B02,French Bean (Local),retail,439.2,397.4,41.8
+SYNTHETIC,B03,Cucumber (Local),farm,872.0,797.0,75.0
+SYNTHETIC,B03,Cucumber (Local),collection,797.0,791.3,5.7
+SYNTHETIC,B03,Cucumber (Local),wholesale,791.3,708.7,82.6
+SYNTHETIC,B03,Cucumber (Local),retail,708.7,683.5,25.2
+SYNTHETIC,B04,Tomato Big (Nepali),farm,729.0,658.3,70.7
+SYNTHETIC,B04,Tomato Big (Nepali),collection,658.3,615.8,42.5
+SYNTHETIC,B04,Tomato Big (Nepali),wholesale,615.8,559.1,56.7
+SYNTHETIC,B04,Tomato Big (Nepali),retail,559.1,501.7,57.4
+SYNTHETIC,B05,Tomato Big (Nepali),farm,825.0,754.2,70.8
+SYNTHETIC,B05,Tomato Big (Nepali),collection,754.2,703.7,50.5
+SYNTHETIC,B05,Tomato Big (Nepali),wholesale,703.7,618.2,85.5
+SYNTHETIC,B05,Tomato Big (Nepali),retail,618.2,575.6,42.6
+SYNTHETIC,B06,Cucumber (Local),farm,476.0,442.1,33.9
+SYNTHETIC,B06,Cucumber (Local),collection,442.1,432.8,9.3
+SYNTHETIC,B06,Cucumber (Local),wholesale,432.8,409.8,23.0
+SYNTHETIC,B06,Cucumber (Local),retail,409.8,401.1,8.7
+SYNTHETIC,B07,Cucumber (Local),farm,430.0,399.3,30.7
+SYNTHETIC,B07,Cucumber (Local),collection,399.3,386.5,12.8
+SYNTHETIC,B07,Cucumber (Local),wholesale,386.5,378.3,8.2
+SYNTHETIC,B07,Cucumber (Local),retail,378.3,360.3,18.0
+SYNTHETIC,B08,French Bean (Local),farm,924.0,860.3,63.7
+SYNTHETIC,B08,French Bean (Local),collection,860.3,777.2,83.1
+SYNTHETIC,B08,French Bean (Local),wholesale,777.2,731.2,46.0
+SYNTHETIC,B08,French Bean (Local),retail,731.2,659.8,71.4
+SYNTHETIC,B09,Cucumber (Local),farm,240.0,235.0,5.0
+SYNTHETIC,B09,Cucumber (Local),collection,235.0,222.1,12.9
+SYNTHETIC,B09,Cucumber (Local),wholesale,222.1,217.2,4.9
+SYNTHETIC,B09,Cucumber (Local),retail,217.2,203.0,14.2
+SYNTHETIC,B10,Tomato Big (Nepali),farm,901.0,813.0,88.0
+SYNTHETIC,B10,Tomato Big (Nepali),collection,813.0,732.3,80.7
+SYNTHETIC,B10,Tomato Big (Nepali),wholesale,732.3,672.9,59.4
+SYNTHETIC,B10,Tomato Big (Nepali),retail,672.9,590.8,82.1
+SYNTHETIC,B11,French Bean (Local),farm,430.0,406.0,24.0
+SYNTHETIC,B11,French Bean (Local),collection,406.0,378.8,27.2
+SYNTHETIC,B11,French Bean (Local),wholesale,378.8,366.4,12.4
+SYNTHETIC,B11,French Bean (Local),retail,366.4,357.0,9.4
+SYNTHETIC,B12,Tomato Big (Nepali),farm,864.0,773.5,90.5
+SYNTHETIC,B12,Tomato Big (Nepali),collection,773.5,696.0,77.5
+SYNTHETIC,B12,Tomato Big (Nepali),wholesale,696.0,600.2,95.8
+SYNTHETIC,B12,Tomato Big (Nepali),retail,600.2,570.9,29.3
+SYNTHETIC,B13,French Bean (Local),farm,957.0,942.7,14.3
+SYNTHETIC,B13,French Bean (Local),collection,942.7,870.3,72.4
+SYNTHETIC,B13,French Bean (Local),wholesale,870.3,811.3,59.0
+SYNTHETIC,B13,French Bean (Local),retail,811.3,769.7,41.6
+SYNTHETIC,B14,French Bean (Local),farm,774.0,751.4,22.6
+SYNTHETIC,B14,French Bean (Local),collection,751.4,694.9,56.5
+SYNTHETIC,B14,French Bean (Local),wholesale,694.9,639.0,55.9
+SYNTHETIC,B14,French Bean (Local),retail,639.0,609.2,29.8
+SYNTHETIC,B15,French Bean (Local),farm,589.0,555.9,33.1
+SYNTHETIC,B15,French Bean (Local),collection,555.9,518.0,37.9
+SYNTHETIC,B15,French Bean (Local),wholesale,518.0,480.2,37.8
+SYNTHETIC,B15,French Bean (Local),retail,480.2,480.2,0.0
+SYNTHETIC,B16,Cucumber (Local),farm,899.0,855.2,43.8
+SYNTHETIC,B16,Cucumber (Local),collection,855.2,796.3,58.9
+SYNTHETIC,B16,Cucumber (Local),wholesale,796.3,709.7,86.6
+SYNTHETIC,B16,Cucumber (Local),retail,709.7,688.5,21.2
+SYNTHETIC,B17,Cucumber (Local),farm,795.0,792.6,2.4
+SYNTHETIC,B17,Cucumber (Local),collection,792.6,767.6,25.0
+SYNTHETIC,B17,Cucumber (Local),wholesale,767.6,729.9,37.7
+SYNTHETIC,B17,Cucumber (Local),retail,729.9,720.7,9.2
+SYNTHETIC,B18,Tomato Big (Nepali),farm,806.0,733.2,72.8
+SYNTHETIC,B18,Tomato Big (Nepali),collection,733.2,671.8,61.4
+SYNTHETIC,B18,Tomato Big (Nepali),wholesale,671.8,621.4,50.4
+SYNTHETIC,B18,Tomato Big (Nepali),retail,621.4,540.2,81.2
+SYNTHETIC,B19,Cucumber (Local),farm,816.0,764.2,51.8
+SYNTHETIC,B19,Cucumber (Local),collection,764.2,741.7,22.5
+SYNTHETIC,B19,Cucumber (Local),wholesale,741.7,709.6,32.1
+SYNTHETIC,B19,Cucumber (Local),retail,709.6,624.8,84.8
+SYNTHETIC,B20,Tomato Big (Nepali),farm,249.0,214.4,34.6
+SYNTHETIC,B20,Tomato Big (Nepali),collection,214.4,206.2,8.2
+SYNTHETIC,B20,Tomato Big (Nepali),wholesale,206.2,186.1,20.1
+SYNTHETIC,B20,Tomato Big (Nepali),retail,186.1,172.1,14.0
+SYNTHETIC,B21,Tomato Big (Nepali),farm,632.0,564.0,68.0
+SYNTHETIC,B21,Tomato Big (Nepali),collection,564.0,525.7,38.3
+SYNTHETIC,B21,Tomato Big (Nepali),wholesale,525.7,494.5,31.2
+SYNTHETIC,B21,Tomato Big (Nepali),retail,494.5,441.5,53.0
+SYNTHETIC,B22,French Bean (Local),farm,278.0,258.8,19.2
+SYNTHETIC,B22,French Bean (Local),collection,258.8,234.7,24.1
+SYNTHETIC,B22,French Bean (Local),wholesale,234.7,227.5,7.2
+SYNTHETIC,B22,French Bean (Local),retail,227.5,222.2,5.3
+SYNTHETIC,B23,French Bean (Local),farm,443.0,425.0,18.0
+SYNTHETIC,B23,French Bean (Local),collection,425.0,417.3,7.7
+SYNTHETIC,B23,French Bean (Local),wholesale,417.3,385.9,31.4
+SYNTHETIC,B23,French Bean (Local),retail,385.9,373.0,12.9
+SYNTHETIC,B24,Tomato Big (Nepali),farm,279.0,264.6,14.4
+SYNTHETIC,B24,Tomato Big (Nepali),collection,264.6,236.6,28.0
+SYNTHETIC,B24,Tomato Big (Nepali),wholesale,236.6,214.4,22.2
+SYNTHETIC,B24,Tomato Big (Nepali),retail,214.4,189.0,25.4
+SYNTHETIC,B25,French Bean (Local),farm,659.0,602.3,56.7
+SYNTHETIC,B25,French Bean (Local),collection,602.3,588.5,13.8
+SYNTHETIC,B25,French Bean (Local),wholesale,588.5,525.5,63.0
+SYNTHETIC,B25,French Bean (Local),retail,525.5,495.9,29.6
+SYNTHETIC,B26,Cucumber (Local),farm,609.0,568.2,40.8
+SYNTHETIC,B26,Cucumber (Local),collection,568.2,534.6,33.6
+SYNTHETIC,B26,Cucumber (Local),wholesale,534.6,512.4,22.2
+SYNTHETIC,B26,Cucumber (Local),retail,512.4,483.9,28.5
+SYNTHETIC,B27,Cucumber (Local),farm,496.0,453.0,43.0
+SYNTHETIC,B27,Cucumber (Local),collection,453.0,411.4,41.6
+SYNTHETIC,B27,Cucumber (Local),wholesale,411.4,380.3,31.1
+SYNTHETIC,B27,Cucumber (Local),retail,380.3,359.5,20.8
+SYNTHETIC,B28,Cucumber (Local),farm,547.0,522.3,24.7
+SYNTHETIC,B28,Cucumber (Local),collection,522.3,505.3,17.0
+SYNTHETIC,B28,Cucumber (Local),wholesale,505.3,468.6,36.7
+SYNTHETIC,B28,Cucumber (Local),retail,468.6,468.6,0.0
+SYNTHETIC,B29,Cucumber (Local),farm,530.0,496.9,33.1
+SYNTHETIC,B29,Cucumber (Local),collection,496.9,465.7,31.2
+SYNTHETIC,B29,Cucumber (Local),wholesale,465.7,436.7,29.0
+SYNTHETIC,B29,Cucumber (Local),retail,436.7,431.8,4.9
+SYNTHETIC,B30,Cucumber (Local),farm,898.0,828.6,69.4
+SYNTHETIC,B30,Cucumber (Local),collection,828.6,755.0,73.6
+SYNTHETIC,B30,Cucumber (Local),wholesale,755.0,710.4,44.6
+SYNTHETIC,B30,Cucumber (Local),retail,710.4,681.2,29.2
+SYNTHETIC,B31,Cucumber (Local),farm,466.0,456.8,9.2
+SYNTHETIC,B31,Cucumber (Local),collection,456.8,456.8,0.0
+SYNTHETIC,B31,Cucumber (Local),wholesale,456.8,444.9,11.9
+SYNTHETIC,B31,Cucumber (Local),retail,444.9,424.7,20.2
+SYNTHETIC,B32,Cucumber (Local),farm,974.0,974.0,0.0
+SYNTHETIC,B32,Cucumber (Local),collection,974.0,942.2,31.8
+SYNTHETIC,B32,Cucumber (Local),wholesale,942.2,866.5,75.7
+SYNTHETIC,B32,Cucumber (Local),retail,866.5,830.9,35.6
+SYNTHETIC,B33,French Bean (Local),farm,942.0,890.7,51.3
+SYNTHETIC,B33,French Bean (Local),collection,890.7,831.8,58.9
+SYNTHETIC,B33,French Bean (Local),wholesale,831.8,822.6,9.2
+SYNTHETIC,B33,French Bean (Local),retail,822.6,793.9,28.7
+SYNTHETIC,B34,Tomato Big (Nepali),farm,628.0,564.5,63.5
+SYNTHETIC,B34,Tomato Big (Nepali),collection,564.5,523.9,40.6
+SYNTHETIC,B34,Tomato Big (Nepali),wholesale,523.9,503.4,20.5
+SYNTHETIC,B34,Tomato Big (Nepali),retail,503.4,466.3,37.1
+SYNTHETIC,B35,Tomato Big (Nepali),farm,745.0,690.5,54.5
+SYNTHETIC,B35,Tomato Big (Nepali),collection,690.5,645.8,44.7
+SYNTHETIC,B35,Tomato Big (Nepali),wholesale,645.8,606.6,39.2
+SYNTHETIC,B35,Tomato Big (Nepali),retail,606.6,559.3,47.3
+SYNTHETIC,B36,Cucumber (Local),farm,608.0,563.4,44.6
+SYNTHETIC,B36,Cucumber (Local),collection,563.4,506.8,56.6
+SYNTHETIC,B36,Cucumber (Local),wholesale,506.8,484.4,22.4
+SYNTHETIC,B36,Cucumber (Local),retail,484.4,434.7,49.7
+SYNTHETIC,B37,Cucumber (Local),farm,416.0,412.7,3.3
+SYNTHETIC,B37,Cucumber (Local),collection,412.7,393.0,19.7
+SYNTHETIC,B37,Cucumber (Local),wholesale,393.0,354.6,38.4
+SYNTHETIC,B37,Cucumber (Local),retail,354.6,338.5,16.1
+SYNTHETIC,B38,Cucumber (Local),farm,890.0,873.9,16.1
+SYNTHETIC,B38,Cucumber (Local),collection,873.9,781.7,92.2
+SYNTHETIC,B38,Cucumber (Local),wholesale,781.7,753.3,28.4
+SYNTHETIC,B38,Cucumber (Local),retail,753.3,735.8,17.5
+SYNTHETIC,B39,Tomato Big (Nepali),farm,850.0,812.8,37.2
+SYNTHETIC,B39,Tomato Big (Nepali),collection,812.8,760.7,52.1
+SYNTHETIC,B39,Tomato Big (Nepali),wholesale,760.7,744.8,15.9
+SYNTHETIC,B39,Tomato Big (Nepali),retail,744.8,650.1,94.7
+SYNTHETIC,B40,Cucumber (Local),farm,947.0,915.3,31.7
+SYNTHETIC,B40,Cucumber (Local),collection,915.3,890.2,25.1
+SYNTHETIC,B40,Cucumber (Local),wholesale,890.2,808.1,82.1
+SYNTHETIC,B40,Cucumber (Local),retail,808.1,792.2,15.9

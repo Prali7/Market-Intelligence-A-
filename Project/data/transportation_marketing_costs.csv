@@ -1,0 +1,61 @@
+data_status,shipment_id,date,route,crop,quantity_kg,transport_npr,packaging_npr,loading_npr,unloading_npr,market_fees_npr,paid_by
+SYNTHETIC,SH001,2026-09-11,Gajuri-Kalimati,Cucumber (Local),596.0,3790.0,760.0,180.0,180.0,310.0,collector
+SYNTHETIC,SH002,2026-09-28,Dhunibesi-Kalimati,Cucumber (Local),295.0,1390.0,400.0,90.0,90.0,200.0,collector
+SYNTHETIC,SH003,2026-08-26,Dhunibesi-Kalimati,French Bean (Local),1099.0,6470.0,970.0,330.0,330.0,740.0,farmer
+SYNTHETIC,SH004,2026-08-26,Benighat-Kalimati,Tomato Big (Nepali),1039.0,5010.0,1550.0,310.0,310.0,690.0,farmer
+SYNTHETIC,SH005,2026-08-09,Nilkantha-Kalimati,French Bean (Local),685.0,2590.0,420.0,210.0,210.0,390.0,farmer
+SYNTHETIC,SH006,2026-10-23,Gajuri-Kalimati,Cucumber (Local),261.0,1920.0,260.0,80.0,80.0,140.0,farmer
+SYNTHETIC,SH007,2026-09-08,Dhunibesi-Kalimati,Tomato Big (Nepali),574.0,2330.0,810.0,170.0,170.0,380.0,farmer
+SYNTHETIC,SH008,2026-10-04,Benighat-Kalimati,Tomato Big (Nepali),1094.0,3540.0,1450.0,330.0,330.0,730.0,collector
+SYNTHETIC,SH009,2026-09-24,Benighat-Kalimati,French Bean (Local),1082.0,6860.0,1080.0,320.0,320.0,820.0,shared
+SYNTHETIC,SH010,2026-08-02,Dhunibesi-Kalimati,Tomato Big (Nepali),1013.0,4530.0,1050.0,300.0,300.0,480.0,farmer
+SYNTHETIC,SH011,2026-09-25,Gajuri-Kalimati,Cucumber (Local),474.0,2970.0,500.0,140.0,140.0,330.0,collector
+SYNTHETIC,SH012,2026-10-01,Gajuri-Kalimati,Cucumber (Local),615.0,3450.0,680.0,180.0,180.0,310.0,collector
+SYNTHETIC,SH013,2026-10-24,Benighat-Kalimati,Tomato Big (Nepali),1107.0,6070.0,640.0,330.0,330.0,640.0,collector
+SYNTHETIC,SH014,2026-10-01,Dhunibesi-Kalimati,French Bean (Local),1250.0,5140.0,1360.0,380.0,380.0,670.0,shared
+SYNTHETIC,SH015,2026-09-04,Benighat-Kalimati,French Bean (Local),1281.0,4680.0,1510.0,380.0,380.0,990.0,shared
+SYNTHETIC,SH016,2026-10-11,Dhunibesi-Kalimati,French Bean (Local),763.0,3710.0,950.0,230.0,230.0,400.0,farmer
+SYNTHETIC,SH017,2026-08-14,Benighat-Kalimati,French Bean (Local),1331.0,6570.0,930.0,400.0,400.0,680.0,collector
+SYNTHETIC,SH018,2026-08-18,Benighat-Kalimati,Cucumber (Local),1283.0,7080.0,1220.0,380.0,380.0,710.0,shared
+SYNTHETIC,SH019,2026-08-16,Gajuri-Kalimati,Cucumber (Local),1461.0,7420.0,1450.0,440.0,440.0,750.0,collector
+SYNTHETIC,SH020,2026-08-16,Dhunibesi-Kalimati,Tomato Big (Nepali),258.0,1600.0,310.0,80.0,80.0,170.0,farmer
+SYNTHETIC,SH021,2026-10-29,Nilkantha-Kalimati,Tomato Big (Nepali),581.0,3900.0,490.0,170.0,170.0,450.0,collector
+SYNTHETIC,SH022,2026-10-02,Gajuri-Kalimati,Cucumber (Local),1022.0,4290.0,1410.0,310.0,310.0,720.0,farmer
+SYNTHETIC,SH023,2026-08-14,Gajuri-Kalimati,Cucumber (Local),1049.0,3470.0,1090.0,310.0,310.0,790.0,farmer
+SYNTHETIC,SH024,2026-09-09,Dhunibesi-Kalimati,French Bean (Local),770.0,5080.0,790.0,230.0,230.0,350.0,collector
+SYNTHETIC,SH025,2026-10-13,Gajuri-Kalimati,Tomato Big (Nepali),293.0,1930.0,160.0,90.0,90.0,160.0,farmer
+SYNTHETIC,SH026,2026-09-18,Benighat-Kalimati,French Bean (Local),1317.0,6750.0,1740.0,400.0,400.0,640.0,collector
+SYNTHETIC,SH027,2026-09-10,Nilkantha-Kalimati,Cucumber (Local),687.0,2480.0,640.0,210.0,210.0,490.0,farmer
+SYNTHETIC,SH028,2026-10-28,Dhunibesi-Kalimati,Cucumber (Local),386.0,2520.0,250.0,120.0,120.0,200.0,farmer
+SYNTHETIC,SH029,2026-08-05,Nilkantha-Kalimati,Tomato Big (Nepali),280.0,1780.0,200.0,80.0,80.0,140.0,farmer
+SYNTHETIC,SH030,2026-09-08,Nilkantha-Kalimati,Cucumber (Local),987.0,4850.0,1190.0,300.0,300.0,590.0,farmer
+SYNTHETIC,SH031,2026-10-14,Nilkantha-Kalimati,Cucumber (Local),532.0,2870.0,560.0,160.0,160.0,380.0,shared
+SYNTHETIC,SH032,2026-08-13,Gajuri-Kalimati,French Bean (Local),1131.0,4480.0,1620.0,340.0,340.0,490.0,collector
+SYNTHETIC,SH033,2026-10-28,Benighat-Kalimati,French Bean (Local),371.0,1840.0,270.0,110.0,110.0,200.0,shared
+SYNTHETIC,SH034,2026-08-20,Gajuri-Kalimati,Tomato Big (Nepali),489.0,2700.0,680.0,150.0,150.0,260.0,shared
+SYNTHETIC,SH035,2026-09-23,Nilkantha-Kalimati,Tomato Big (Nepali),686.0,2910.0,550.0,210.0,210.0,320.0,collector
+SYNTHETIC,SH036,2026-10-28,Nilkantha-Kalimati,French Bean (Local),673.0,4140.0,880.0,200.0,200.0,340.0,farmer
+SYNTHETIC,SH037,2026-08-13,Benighat-Kalimati,French Bean (Local),695.0,4090.0,410.0,210.0,210.0,380.0,collector
+SYNTHETIC,SH038,2026-08-03,Dhunibesi-Kalimati,Tomato Big (Nepali),842.0,2650.0,990.0,250.0,250.0,650.0,farmer
+SYNTHETIC,SH039,2026-08-01,Dhunibesi-Kalimati,Tomato Big (Nepali),1051.0,3780.0,1090.0,320.0,320.0,760.0,collector
+SYNTHETIC,SH040,2026-10-18,Gajuri-Kalimati,Cucumber (Local),459.0,3170.0,370.0,140.0,140.0,290.0,collector
+SYNTHETIC,SH041,2026-10-04,Gajuri-Kalimati,French Bean (Local),512.0,1850.0,710.0,150.0,150.0,390.0,farmer
+SYNTHETIC,SH042,2026-08-27,Dhunibesi-Kalimati,French Bean (Local),1499.0,8540.0,1410.0,450.0,450.0,920.0,farmer
+SYNTHETIC,SH043,2026-08-24,Benighat-Kalimati,Cucumber (Local),1018.0,5170.0,1480.0,310.0,310.0,590.0,farmer
+SYNTHETIC,SH044,2026-10-10,Gajuri-Kalimati,French Bean (Local),361.0,2560.0,280.0,110.0,110.0,270.0,collector
+SYNTHETIC,SH045,2026-08-10,Benighat-Kalimati,Cucumber (Local),857.0,4080.0,460.0,260.0,260.0,650.0,farmer
+SYNTHETIC,SH046,2026-09-13,Nilkantha-Kalimati,Tomato Big (Nepali),589.0,2190.0,720.0,180.0,180.0,370.0,shared
+SYNTHETIC,SH047,2026-10-14,Benighat-Kalimati,Cucumber (Local),1223.0,5600.0,1000.0,370.0,370.0,580.0,farmer
+SYNTHETIC,SH048,2026-09-18,Nilkantha-Kalimati,French Bean (Local),183.0,1440.0,190.0,50.0,50.0,120.0,farmer
+SYNTHETIC,SH049,2026-09-25,Gajuri-Kalimati,Cucumber (Local),1275.0,4420.0,880.0,380.0,380.0,540.0,farmer
+SYNTHETIC,SH050,2026-08-04,Dhunibesi-Kalimati,Cucumber (Local),484.0,2220.0,620.0,150.0,150.0,390.0,farmer
+SYNTHETIC,SH051,2026-08-16,Benighat-Kalimati,Cucumber (Local),524.0,2360.0,500.0,160.0,160.0,290.0,farmer
+SYNTHETIC,SH052,2026-09-25,Benighat-Kalimati,Tomato Big (Nepali),753.0,4740.0,750.0,230.0,230.0,500.0,farmer
+SYNTHETIC,SH053,2026-09-04,Gajuri-Kalimati,French Bean (Local),1146.0,4660.0,1490.0,340.0,340.0,590.0,farmer
+SYNTHETIC,SH054,2026-10-03,Nilkantha-Kalimati,Tomato Big (Nepali),861.0,2730.0,1270.0,260.0,260.0,520.0,collector
+SYNTHETIC,SH055,2026-08-06,Benighat-Kalimati,Cucumber (Local),681.0,4320.0,400.0,200.0,200.0,530.0,farmer
+SYNTHETIC,SH056,2026-08-29,Benighat-Kalimati,Cucumber (Local),1217.0,7680.0,890.0,370.0,370.0,900.0,farmer
+SYNTHETIC,SH057,2026-08-12,Nilkantha-Kalimati,Tomato Big (Nepali),1114.0,6150.0,1530.0,330.0,330.0,720.0,farmer
+SYNTHETIC,SH058,2026-08-19,Benighat-Kalimati,Tomato Big (Nepali),808.0,2870.0,880.0,240.0,240.0,640.0,farmer
+SYNTHETIC,SH059,2026-10-17,Dhunibesi-Kalimati,Tomato Big (Nepali),1158.0,5820.0,1380.0,350.0,350.0,680.0,collector
+SYNTHETIC,SH060,2026-10-02,Dhunibesi-Kalimati,Tomato Big (Nepali),1193.0,7230.0,1250.0,360.0,360.0,800.0,farmer

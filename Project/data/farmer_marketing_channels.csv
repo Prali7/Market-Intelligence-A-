@@ -1,0 +1,101 @@
+data_status,farmer_id,village,crop,sells_to_collector,sells_to_wholesaler,sells_to_retailer,sells_via_cooperative,sells_direct_to_consumer,sells_collectively,grades_before_sale,packaging
+SYNTHETIC,MF001,Nilkantha,Cucumber (Local),0,0,1,0,0,0,1,jute bag
+SYNTHETIC,MF002,Nilkantha,French Bean (Local),1,1,0,1,0,0,0,jute bag
+SYNTHETIC,MF003,Gajuri,French Bean (Local),1,0,1,0,0,0,0,doko
+SYNTHETIC,MF004,Dhunibesi,French Bean (Local),0,0,1,0,0,0,1,doko
+SYNTHETIC,MF005,Gajuri,Cucumber (Local),0,0,0,0,0,0,1,doko
+SYNTHETIC,MF006,Nilkantha,Tomato Big (Nepali),1,0,0,0,0,1,1,jute bag
+SYNTHETIC,MF007,Gajuri,Cucumber (Local),0,0,0,0,1,1,0,plastic crate
+SYNTHETIC,MF008,Benighat,Cucumber (Local),1,0,0,1,0,0,0,doko
+SYNTHETIC,MF009,Dhunibesi,Cucumber (Local),1,1,0,0,0,0,0,plastic crate
+SYNTHETIC,MF010,Benighat,French Bean (Local),0,0,0,1,0,0,1,doko
+SYNTHETIC,MF011,Benighat,French Bean (Local),1,1,0,0,0,0,0,jute bag
+SYNTHETIC,MF012,Benighat,French Bean (Local),1,0,1,1,1,1,0,plastic crate
+SYNTHETIC,MF013,Benighat,French Bean (Local),0,1,0,0,1,0,1,jute bag
+SYNTHETIC,MF014,Dhunibesi,Cucumber (Local),1,0,0,1,0,1,1,plastic crate
+SYNTHETIC,MF015,Benighat,Tomato Big (Nepali),0,0,0,0,0,1,0,doko
+SYNTHETIC,MF016,Benighat,Cucumber (Local),0,0,1,1,0,0,0,doko
+SYNTHETIC,MF017,Dhunibesi,Tomato Big (Nepali),1,0,0,0,0,0,0,plastic crate
+SYNTHETIC,MF018,Benighat,Tomato Big (Nepali),1,0,0,1,0,0,1,doko
+SYNTHETIC,MF019,Nilkantha,Tomato Big (Nepali),0,0,0,0,0,0,0,plastic crate
+SYNTHETIC,MF020,Dhunibesi,French Bean (Local),1,0,1,0,0,0,0,doko
+SYNTHETIC,MF021,Gajuri,French Bean (Local),1,0,0,0,0,0,1,jute bag
+SYNTHETIC,MF022,Nilkantha,Tomato Big (Nepali),0,0,0,0,0,0,0,jute bag
+SYNTHETIC,MF023,Gajuri,Tomato Big (Nepali),1,0,0,0,0,0,0,doko
+SYNTHETIC,MF024,Nilkantha,Cucumber (Local),1,1,0,0,0,0,0,jute bag
+SYNTHETIC,MF025,Nilkantha,French Bean (Local),1,1,1,0,0,0,0,doko
+SYNTHETIC,MF026,Gajuri,French Bean (Local),1,0,0,0,1,0,0,doko
+SYNTHETIC,MF027,Dhunibesi,Tomato Big (Nepali),1,0,0,0,0,0,1,plastic crate
+SYNTHETIC,MF028,Nilkantha,Cucumber (Local),1,0,1,0,0,0,1,doko
+SYNTHETIC,MF029,Nilkantha,Cucumber (Local),1,1,1,0,0,0,0,doko
+SYNTHETIC,MF030,Dhunibesi,Cucumber (Local),0,0,0,0,0,0,0,jute bag
+SYNTHETIC,MF031,Dhunibesi,French Bean (Local),0,0,1,0,0,0,0,plastic crate
+SYNTHETIC,MF032,Gajuri,Tomato Big (Nepali),1,1,0,0,0,0,1,jute bag
+SYNTHETIC,MF033,Nilkantha,Tomato Big (Nepali),1,1,0,0,1,1,0,doko
+SYNTHETIC,MF034,Nilkantha,French Bean (Local),1,1,1,0,0,0,1,plastic crate
+SYNTHETIC,MF035,Benighat,French Bean (Local),1,0,0,1,0,1,1,doko
+SYNTHETIC,MF036,Gajuri,French Bean (Local),1,1,0,0,0,0,0,plastic crate
+SYNTHETIC,MF037,Nilkantha,Cucumber (Local),1,1,0,0,0,0,0,doko
+SYNTHETIC,MF038,Benighat,Cucumber (Local),1,1,0,1,0,0,0,doko
+SYNTHETIC,MF039,Benighat,Cucumber (Local),0,0,0,0,0,0,1,jute bag
+SYNTHETIC,MF040,Dhunibesi,Cucumber (Local),1,0,0,0,0,1,1,plastic crate
+SYNTHETIC,MF041,Gajuri,Cucumber (Local),1,0,1,0,0,1,0,plastic crate
+SYNTHETIC,MF042,Nilkantha,French Bean (Local),1,0,0,1,0,0,1,doko
+SYNTHETIC,MF043,Gajuri,French Bean (Local),0,0,0,0,0,0,1,doko
+SYNTHETIC,MF044,Benighat,Tomato Big (Nepali),1,0,0,0,0,0,1,jute bag
+SYNTHETIC,MF045,Benighat,French Bean (Local),1,0,0,0,0,1,1,doko
+SYNTHETIC,MF046,Dhunibesi,Tomato Big (Nepali),0,0,0,0,0,1,0,doko
+SYNTHETIC,MF047,Gajuri,Cucumber (Local),1,1,0,1,0,0,0,doko
+SYNTHETIC,MF048,Benighat,Tomato Big (Nepali),0,1,0,0,0,0,0,plastic crate
+SYNTHETIC,MF049,Benighat,Cucumber (Local),0,1,0,1,0,0,0,doko
+SYNTHETIC,MF050,Nilkantha,French Bean (Local),1,0,0,0,0,0,0,doko
+SYNTHETIC,MF051,Nilkantha,French Bean (Local),1,0,0,0,0,0,0,jute bag
+SYNTHETIC,MF052,Dhunibesi,French Bean (Local),0,1,0,0,0,1,1,plastic crate
+SYNTHETIC,MF053,Gajuri,French Bean (Local),0,0,0,0,0,0,0,plastic crate
+SYNTHETIC,MF054,Dhunibesi,Cucumber (Local),1,0,0,0,0,0,0,jute bag
+SYNTHETIC,MF055,Gajuri,Cucumber (Local),1,1,1,0,0,1,1,plastic crate
+SYNTHETIC,MF056,Dhunibesi,Tomato Big (Nepali),0,1,0,0,0,1,1,doko
+SYNTHETIC,MF057,Dhunibesi,Cucumber (Local),0,1,1,0,0,0,1,doko
+SYNTHETIC,MF058,Gajuri,French Bean (Local),0,1,0,0,0,1,1,jute bag
+SYNTHETIC,MF059,Gajuri,French Bean (Local),1,1,0,0,0,0,1,doko
+SYNTHETIC,MF060,Benighat,French Bean (Local),1,0,0,0,0,1,1,doko
+SYNTHETIC,MF061,Gajuri,Cucumber (Local),0,0,1,0,0,0,1,plastic crate
+SYNTHETIC,MF062,Nilkantha,French Bean (Local),1,0,0,0,0,0,1,doko
+SYNTHETIC,MF063,Dhunibesi,French Bean (Local),0,0,0,0,0,1,0,doko
+SYNTHETIC,MF064,Dhunibesi,French Bean (Local),0,0,0,0,0,0,1,plastic crate
+SYNTHETIC,MF065,Nilkantha,Cucumber (Local),1,1,0,1,0,1,0,doko
+SYNTHETIC,MF066,Nilkantha,French Bean (Local),1,0,0,0,0,0,1,jute bag
+SYNTHETIC,MF067,Nilkantha,French Bean (Local),1,0,1,0,0,0,1,plastic crate
+SYNTHETIC,MF068,Gajuri,Tomato Big (Nepali),0,0,0,0,0,0,1,doko
+SYNTHETIC,MF069,Benighat,French Bean (Local),0,0,0,0,1,0,1,doko
+SYNTHETIC,MF070,Nilkantha,Cucumber (Local),1,0,0,1,0,0,0,jute bag
+SYNTHETIC,MF071,Dhunibesi,French Bean (Local),0,1,0,0,0,0,1,doko
+SYNTHETIC,MF072,Nilkantha,Cucumber (Local),1,0,1,1,0,1,0,jute bag
+SYNTHETIC,MF073,Gajuri,Cucumber (Local),0,0,0,0,0,0,1,plastic crate
+SYNTHETIC,MF074,Gajuri,French Bean (Local),1,0,0,1,0,1,0,doko
+SYNTHETIC,MF075,Benighat,Cucumber (Local),1,0,0,1,0,0,1,plastic crate
+SYNTHETIC,MF076,Benighat,Tomato Big (Nepali),0,0,0,0,0,0,0,jute bag
+SYNTHETIC,MF077,Gajuri,Tomato Big (Nepali),0,0,0,0,0,0,1,plastic crate
+SYNTHETIC,MF078,Dhunibesi,Cucumber (Local),1,1,0,0,0,0,0,doko
+SYNTHETIC,MF079,Nilkantha,Cucumber (Local),1,0,0,0,0,0,1,doko
+SYNTHETIC,MF080,Nilkantha,Tomato Big (Nepali),1,1,0,0,0,0,0,doko
+SYNTHETIC,MF081,Benighat,Tomato Big (Nepali),0,0,0,1,0,1,1,plastic crate
+SYNTHETIC,MF082,Nilkantha,Tomato Big (Nepali),1,1,0,0,0,0,0,doko
+SYNTHETIC,MF083,Dhunibesi,Tomato Big (Nepali),1,0,0,0,0,1,1,doko
+SYNTHETIC,MF084,Dhunibesi,Cucumber (Local),1,0,0,0,0,1,1,doko
+SYNTHETIC,MF085,Nilkantha,Cucumber (Local),1,1,0,0,0,0,1,doko
+SYNTHETIC,MF086,Nilkantha,Cucumber (Local),1,0,0,0,0,0,1,doko
+SYNTHETIC,MF087,Nilkantha,French Bean (Local),0,0,0,0,0,0,0,jute bag
+SYNTHETIC,MF088,Gajuri,French Bean (Local),1,0,0,0,0,1,0,doko
+SYNTHETIC,MF089,Gajuri,Cucumber (Local),1,0,0,0,0,1,1,doko
+SYNTHETIC,MF090,Benighat,Tomato Big (Nepali),1,1,0,0,0,0,0,doko
+SYNTHETIC,MF091,Gajuri,French Bean (Local),0,1,1,1,0,0,1,doko
+SYNTHETIC,MF092,Benighat,Cucumber (Local),0,0,0,0,0,1,0,doko
+SYNTHETIC,MF093,Dhunibesi,Cucumber (Local),1,0,0,0,0,1,1,doko
+SYNTHETIC,MF094,Dhunibesi,French Bean (Local),0,1,0,0,0,0,0,doko
+SYNTHETIC,MF095,Benighat,French Bean (Local),1,0,0,0,0,1,0,jute bag
+SYNTHETIC,MF096,Benighat,French Bean (Local),1,1,0,0,0,0,1,jute bag
+SYNTHETIC,MF097,Dhunibesi,Tomato Big (Nepali),1,0,0,0,0,0,0,plastic crate
+SYNTHETIC,MF098,Nilkantha,Cucumber (Local),0,1,0,0,1,0,0,jute bag
+SYNTHETIC,MF099,Benighat,Tomato Big (Nepali),1,0,0,0,0,0,0,jute bag
+SYNTHETIC,MF100,Nilkantha,French Bean (Local),0,0,0,0,0,1,0,plastic crate

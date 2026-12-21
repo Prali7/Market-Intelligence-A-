@@ -1,0 +1,9 @@
+file_name,rows,columns,real_rows,synthetic_rows,other_or_unlabelled_rows,use_in_empirical_findings
+REAL_kalimati_wholesale_prices_2026-12-20.csv,14,11,14,0,0,YES - REAL rows only
+daily_wholesale_market_prices.csv,270,8,0,270,0,NO - synthetic/illustrative only
+farmer_market_prices.csv,60,7,0,60,0,NO - synthetic/illustrative only
+farmer_marketing_channels.csv,100,12,0,100,0,NO - synthetic/illustrative only
+farmer_sales_records.csv,300,9,0,300,0,NO - synthetic/illustrative only
+postharvest_quantity_losses.csv,160,7,0,160,0,NO - synthetic/illustrative only
+produce_quality_and_grading.csv,160,6,0,160,0,NO - synthetic/illustrative only
+transportation_marketing_costs.csv,60,12,0,60,0,NO - synthetic/illustrative only
