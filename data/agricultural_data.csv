@@ -1,0 +1,10 @@
+crop,month,farm_gate_price,wholesale_price,retail_price
+Cucumber,August,28,37,47
+Cucumber,September,30,39,50
+Cucumber,October,32,42,53
+Tomato,August,40,52,65
+Tomato,September,42,55,68
+Tomato,October,45,58,72
+French Bean,August,50,62,75
+French Bean,September,53,65,78
+French Bean,October,55,68,82
